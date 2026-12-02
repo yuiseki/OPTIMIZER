@@ -21,7 +21,7 @@
     "@types/react-dom": "18.3.0",
     "cheerio": "^1.0.0-rc.12",
     "d3-dsv": "^3.0.0",
-    "dotenv": "^16.0.3",
+    "dotenv": "^18.0.0",
     "eslint": "8.57.0",
     "eslint-config-next": "14.2.8",
     "hnswlib-node": "^1.4.2",
